@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,6 +13,11 @@
 </head>
 <body>
 
+    <!-- skip to main content -->
+    <a href="#main-content" class="visually-hidden-focusable p-2 bg-white text-dark">
+        Skip to main content
+    </a>
+
     <!-- top of the website -->
     <header class="bg-dark text-white text-center p-4">
         <h1>Campus Student Planner</h1>
@@ -28,7 +32,7 @@
         </div>
     </nav>
 
-    <main class="container my-4">
+    <main id="main-content" class="container my-4" tabindex="-1">
 
         <h2>Weekly Class Schedule</h2>
         <p>Check your classes throughout the week.</p>
@@ -39,7 +43,7 @@
                 Previous Week
             </button>
 
-            <h3 id="current-week" class="h5 mb-0">Current Week</h3>
+            <h3 id="current-week" class="h5 mb-0" aria-live="polite">Current Week</h3>
 
             <button id="next-week" class="btn btn-outline-primary">
                 Next Week
@@ -47,7 +51,7 @@
         </div>
 
         <!-- weekly class table -->
-        <div class="table-responsive">
+        <div class="table-responsive" tabindex="0" role="region" aria-label="Weekly class schedule">
             <table class="table table-bordered text-center">
                 <caption>Example weekly class schedule</caption>
 

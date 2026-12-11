@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,6 +13,11 @@
 </head>
 <body>
 
+    <!-- skip to main content -->
+    <a href="#main-content" class="visually-hidden-focusable p-2 bg-white text-dark">
+        Skip to main content
+    </a>
+
     <!-- top of the website -->
     <header class="bg-dark text-white text-center p-4">
         <h1>Campus Student Planner</h1>
@@ -28,7 +32,7 @@
         </div>
     </nav>
 
-    <main class="container my-4">
+    <main id="main-content" class="container my-4" tabindex="-1">
 
         <h2>Assignment Tracker</h2>
         <p>Keep track of your homework and due dates.</p>
@@ -116,3 +120,4 @@
 
 </body>
 </html>
+
